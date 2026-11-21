@@ -1,0 +1,43 @@
+name: questarr
+services:
+  questarr:
+    image: ghcr.io/doezer/questarr:v1.6.0@sha256:0c0ff026d6f0637eb9e5a15bc1486cac0b849f9418351388739be82c111ab802
+    container_name: questarr
+    restart: unless-stopped
+    ports:
+      - target: 5000
+        published: "5000"
+        protocol: tcp
+    environment:
+      - PORT=5000
+      - SQLITE_DB_PATH=/app/data/sqlite.db
+      - PUID=1000
+      - PGID=1000
+      - UMASK=022
+    volumes:
+      - type: bind
+        source: /DATA/AppData/questarr
+        target: /app/data
+      - type: bind
+        source: /DATA/Downloads
+        target: /data
+    healthcheck:
+      test:
+        - CMD
+        - node
+        - -e
+        - "require('http').get('http://localhost:' + (process.env.PORT || 5000) + '/api/health', (r) => process.exit(r.statusCode === 200 ? 0 : 1)).on('error', () => process.exit(1))"
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 40s
+x-casaos:
+  id: com.doezer.questarr
+  main: questarr
+  index: /
+  port_map: "5000"
+  scheme: http
+  icon: https://cdn.jsdelivr.net/gh/Doezer/questarr-zimaos-store@gh-pages/apps/com.doezer.questarr/assets/icon.png
+  title:
+    en_US: Questarr
+  version: "1.6.0"

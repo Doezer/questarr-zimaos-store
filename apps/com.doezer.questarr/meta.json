@@ -1,0 +1,40 @@
+{
+  "thumbnail": "/apps/com.doezer.questarr/assets/thumbnail.webp",
+  "screenshot_link": [
+    "/apps/com.doezer.questarr/assets/screenshot-1.webp",
+    "/apps/com.doezer.questarr/assets/screenshot-2.webp",
+    "/apps/com.doezer.questarr/assets/screenshot-3.webp",
+    "/apps/com.doezer.questarr/assets/screenshot-4.webp",
+    "/apps/com.doezer.questarr/assets/screenshot-5.webp"
+  ],
+  "tagline": "Discover, track and download your video games.",
+  "description": "Questarr is a video game management application inspired by the *Arr apps (Sonarr, Radarr, Prowlarr). Track your collection, discover new releases through IGDB, RSS and xREL, search your Torznab/Newznab indexers, and send releases straight to your download client. The first account created in the web interface becomes the administrator.",
+  "tips": {
+    "before_install": "The default library mount (/DATA/Downloads) should point at the same root your download client writes into. Configure the matching path under Settings -> Path Mappings, or remove the mount if you import manually."
+  },
+  "author": "Doezer",
+  "developer": "Doezer",
+  "category": "Media",
+  "architectures": [
+    "amd64",
+    "arm64"
+  ],
+  "update_at": "2026-11-02",
+  "website": "https://github.com/Doezer/Questarr",
+  "repo": "https://github.com/Doezer/Questarr",
+  "support": "https://github.com/Doezer/Questarr/issues",
+  "docs": "https://github.com/Doezer/Questarr#readme",
+  "title": "Questarr",
+  "release_note": "See https://github.com/Doezer/Questarr/releases/tag/v1.6.0",
+  "base_url": "https://cdn.jsdelivr.net/gh/Doezer/questarr-zimaos-store@gh-pages",
+  "id": "com.doezer.questarr",
+  "version": "1.6.0",
+  "categories": [
+    "media"
+  ],
+  "min_memory": 0,
+  "min_image_size": {
+    "amd64": 197985703,
+    "arm64": 198866180
+  }
+}

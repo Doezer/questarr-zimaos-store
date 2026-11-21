@@ -1,0 +1,29 @@
+{
+  "version": 2,
+  "updated_at": "2026-11-21T13:44:11Z",
+  "app_count": 1,
+  "base_url": "https://cdn.jsdelivr.net/gh/Doezer/questarr-zimaos-store@gh-pages",
+  "apps": [
+    {
+      "id": "com.doezer.questarr",
+      "title": "Questarr",
+      "tagline": "Discover, track and download your video games.",
+      "category": "Media",
+      "categories": [
+        "media"
+      ],
+      "author": "Doezer",
+      "developer": "Doezer",
+      "architectures": [
+        "amd64",
+        "arm64"
+      ],
+      "icon": "/apps/com.doezer.questarr/assets/icon.png",
+      "thumbnail": "/apps/com.doezer.questarr/assets/thumbnail.webp",
+      "compose_url": "/apps/com.doezer.questarr/docker-compose.yml",
+      "meta_url": "/apps/com.doezer.questarr/meta.json",
+      "content_hash": "e50a15d5",
+      "version": "1.6.0"
+    }
+  ]
+}

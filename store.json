@@ -1,0 +1,8 @@
+{
+  "version": 2,
+  "store_id": "doezer-questarr",
+  "name": "Questarr Store",
+  "description": "Questarr, the self-hosted video game manager inspired by the *Arr apps.",
+  "maintainer": "Doezer",
+  "url": "https://github.com/Doezer/questarr-zimaos-store"
+}
