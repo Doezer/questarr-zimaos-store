@@ -25,16 +25,16 @@
   "support": "https://github.com/Doezer/Questarr/issues",
   "docs": "https://github.com/Doezer/Questarr#readme",
   "title": "Questarr",
-  "release_note": "See https://github.com/Doezer/Questarr/releases/tag/v1.7.0",
+  "release_note": "See https://github.com/Doezer/Questarr/releases/tag/v1.7.1",
   "base_url": "https://cdn.jsdelivr.net/gh/Doezer/questarr-zimaos-store@gh-pages",
   "id": "com.doezer.questarr",
-  "version": "1.7.0",
+  "version": "1.7.1",
   "categories": [
     "media"
   ],
   "min_memory": 0,
   "min_image_size": {
-    "amd64": 202138739,
-    "arm64": 202696387
+    "amd64": 202121709,
+    "arm64": 202694242
   }
 }

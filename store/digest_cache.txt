@@ -1,1 +1,1 @@
-ghcr.io/doezer/questarr:v1.7.0 sha256:502b57fb58e84fac6bf00bb079b77015c04494d49832b4841aaad12537e81ee5
+ghcr.io/doezer/questarr:v1.7.1 sha256:10e28349e5cd5927fb3c00a855ffb4882e26d5280bf00f4210b8dce0b8e8ec79
