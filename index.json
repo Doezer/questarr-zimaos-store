@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-11-21T13:44:11Z",
+  "updated_at": "2026-12-13T20:14:37Z",
   "app_count": 1,
   "base_url": "https://cdn.jsdelivr.net/gh/Doezer/questarr-zimaos-store@gh-pages",
   "apps": [
@@ -22,8 +22,8 @@
       "thumbnail": "/apps/com.doezer.questarr/assets/thumbnail.webp",
       "compose_url": "/apps/com.doezer.questarr/docker-compose.yml",
       "meta_url": "/apps/com.doezer.questarr/meta.json",
-      "content_hash": "e50a15d5",
-      "version": "1.6.0"
+      "content_hash": "8a5844db",
+      "version": "1.7.0"
     }
   ]
 }
