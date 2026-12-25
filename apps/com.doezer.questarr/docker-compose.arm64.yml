@@ -1,7 +1,7 @@
 name: questarr
 services:
   questarr:
-    image: ghcr.io/doezer/questarr:v1.7.1@sha256:b6f8cd7caf299a3bdd983778c7dfbe7981fb9a4ee5113ad9f419eaab0339c15e
+    image: ghcr.io/doezer/questarr:v1.7.3@sha256:d22015fdc87adfc7c2c9833905b7adf365732b9f8acb47597743170ede1c2355
     container_name: questarr
     restart: unless-stopped
     ports:
@@ -40,4 +40,4 @@ x-casaos:
   icon: https://cdn.jsdelivr.net/gh/Doezer/questarr-zimaos-store@gh-pages/apps/com.doezer.questarr/assets/icon.png
   title:
     en_US: Questarr
-  version: "1.7.1"
+  version: "1.7.3"

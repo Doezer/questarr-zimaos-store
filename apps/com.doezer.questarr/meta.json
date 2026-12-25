@@ -19,22 +19,22 @@
     "amd64",
     "arm64"
   ],
-  "update_at": "2026-12-13",
+  "update_at": "2026-12-25",
   "website": "https://github.com/Doezer/Questarr",
   "repo": "https://github.com/Doezer/Questarr",
   "support": "https://github.com/Doezer/Questarr/issues",
   "docs": "https://github.com/Doezer/Questarr#readme",
   "title": "Questarr",
-  "release_note": "See https://github.com/Doezer/Questarr/releases/tag/v1.7.1",
+  "release_note": "See https://github.com/Doezer/Questarr/releases/tag/v1.7.3",
   "base_url": "https://cdn.jsdelivr.net/gh/Doezer/questarr-zimaos-store@gh-pages",
   "id": "com.doezer.questarr",
-  "version": "1.7.1",
+  "version": "1.7.3",
   "categories": [
     "media"
   ],
   "min_memory": 0,
   "min_image_size": {
-    "amd64": 202121709,
-    "arm64": 202694242
+    "amd64": 202381993,
+    "arm64": 202787211
   }
 }
